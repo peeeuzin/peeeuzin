@@ -39,7 +39,7 @@ export default me;
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C915%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C916%20hrs%2037%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-50%20hrs%2011%20mins-blue?style=flat)
 
@@ -68,30 +68,31 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               5 hrs 26 mins       █████████████████░░░░░░░░   68.67 % 
-Markdown                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.82 % 
-JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-Rust                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
-Text                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
+TypeScript               5 hrs 41 mins       ████████████████░░░░░░░░░   63.78 % 
+Elixir                   40 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.62 % 
+Markdown                 38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.11 % 
+JSON                     33 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+Rust                     22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 
 🔥 Editors: 
-Claude Code              3 hrs 59 mins       █████████████░░░░░░░░░░░░   50.45 % 
-VS Code                  3 hrs 55 mins       ████████████░░░░░░░░░░░░░   49.55 % 
+VS Code                  4 hrs 56 mins       ██████████████░░░░░░░░░░░   55.24 % 
+Claude Code              3 hrs 59 mins       ███████████░░░░░░░░░░░░░░   44.76 % 
 
 🐱‍💻 Projects: 
-habbit                   7 hrs 29 mins       ████████████████████████░   94.44 % 
-smfps                    26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+habbit                   7 hrs 29 mins       █████████████████████░░░░   83.80 % 
+piea                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   11.27 % 
+smfps                    26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.94 % 
 
 💻 Operating System: 
-Linux                    7 hrs 55 mins       █████████████████████████   100.00 % 
+Linux                    8 hrs 55 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 53 mins (61.75%)
+⏱ AI Coding Time: 4 hrs 53 mins (54.8%)
 
-✍️ 16,194 lines written by AI, 182 lines written by hand (98.89% AI-written)
+✍️ 16,194 lines written by AI, 228 lines written by hand (98.61% AI-written)
 
 🔤 2,905,238 Input Tokens, 816,052 Output Tokens
 
@@ -102,10 +103,10 @@ Linux                    7 hrs 55 mins       ███████████�
 Opus                     20,777 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 98.89% of written lines came from AI
+🤖 AI-Driven — 98.61% of written lines came from AI
 📚 Verbose Prompter — average 2,408 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 3.41% of changed lines were hand-edited
+🚀 High AI Trust — 3.86% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -121,5 +122,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 01/12/2026 08:45:06 UTC
+ Last Updated on 02/12/2026 15:20:52 UTC
 <!--END_SECTION:waka-->
