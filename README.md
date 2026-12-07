@@ -68,45 +68,45 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               3 hrs 33 mins       ███████████████░░░░░░░░░░   60.28 % 
-Elixir                   40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.76 % 
-JSON                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
-YAML                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.28 % 
+TypeScript               3 hrs 17 mins       ███████████████░░░░░░░░░░   59.99 % 
+Elixir                   40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+Markdown                 38 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+JSON                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.48 % 
+YAML                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.22 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 23 mins       ███████████████████░░░░░░   74.43 % 
-Claude Code              1 hr 30 mins        ██████░░░░░░░░░░░░░░░░░░░   25.57 % 
+VS Code                  4 hrs 2 mins        ██████████████████░░░░░░░   73.73 % 
+Claude Code              1 hr 26 mins        ███████░░░░░░░░░░░░░░░░░░   26.27 % 
 
 🐱‍💻 Projects: 
-habbit                   4 hrs 52 mins       █████████████████████░░░░   82.67 % 
-piea                     1 hr                ████░░░░░░░░░░░░░░░░░░░░░   17.05 % 
-delta                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
+habbit                   4 hrs 27 mins       ████████████████████░░░░░   81.36 % 
+piea                     1 hr                █████░░░░░░░░░░░░░░░░░░░░   18.34 % 
+delta                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
 
 💻 Operating System: 
-Linux                    5 hrs 54 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 4 mins (35.26%)
+⏱ AI Coding Time: 1 hr 56 mins (35.23%)
 
-✍️ 3,306 lines written by AI, 193 lines written by hand (94.48% AI-written)
+✍️ 3,213 lines written by AI, 157 lines written by hand (95.34% AI-written)
 
-🔤 1,014,741 Input Tokens, 255,300 Output Tokens
+🔤 952,964 Input Tokens, 240,548 Output Tokens
 
-💵 $17.90 Estimated AI Cost This Week
+💵 $16.94 Estimated AI Cost This Week
 
-🧠 7 AI Sessions, 36 AI Prompts
+🧠 6 AI Sessions, 32 AI Prompts
 
-Opus                     3,790 lines         █████████████████████████   100.00 % 
+Opus                     3,695 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.48% of written lines came from AI
-📚 Verbose Prompter — average 1,822 characters per prompt
+🤖 AI-Driven — 95.34% of written lines came from AI
+📚 Verbose Prompter — average 2,026 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 17.16% of changed lines were hand-edited
+🚀 High AI Trust — 16.4% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -122,5 +122,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 00:29:06 UTC
+ Last Updated on 07/12/2026 00:34:13 UTC
 <!--END_SECTION:waka-->
