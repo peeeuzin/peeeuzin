@@ -68,44 +68,26 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               43 mins             ███████░░░░░░░░░░░░░░░░░░   29.23 % 
-Elixir                   40 mins             ███████░░░░░░░░░░░░░░░░░░   27.63 % 
-Markdown                 31 mins             █████░░░░░░░░░░░░░░░░░░░░   20.97 % 
-JSON                     14 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.57 % 
-HTML                     8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.04 % 
+Elixir                   40 mins             █████████████████░░░░░░░░   67.68 % 
+TypeScript               15 mins             ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
+Git Config               1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
+YAML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 10 mins       ██████████████████████░░░   88.57 % 
-Claude Code              16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.43 % 
+VS Code                  1 hr                █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-habbit                   1 hr 27 mins        ███████████████░░░░░░░░░░   59.17 % 
-piea                     1 hr                ██████████░░░░░░░░░░░░░░░   40.83 % 
+piea                     1 hr                █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    2 hrs 27 mins       █████████████████████████   100.00 % 
+Linux                    1 hr                █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 mins (15.88%)
-
-✍️ 140 lines written by AI, 96 lines written by hand (59.32% AI-written)
-
-🔤 105,971 Input Tokens, 18,771 Output Tokens
-
-💵 $1.16 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 7 AI Prompts
-
-Opus                     148 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-⚖️ Balanced with AI — 59.32% of written lines came from AI
-📄 Detailed Prompter — average 1,180 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 62.15% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
@@ -121,5 +103,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:16:39 UTC
+ Last Updated on 09/12/2026 03:56:54 UTC
 <!--END_SECTION:waka-->
