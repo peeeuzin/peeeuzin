@@ -39,9 +39,9 @@ export default me;
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C919%20hrs%2034%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C920%20hrs%2010%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2021%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -68,46 +68,47 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Rust                     1 hr 37 mins        ██████████████░░░░░░░░░░░   54.12 % 
-Lua                      20 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-C                        19 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-Other                    6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.75 % 
+Rust                     1 hr 37 mins        ███████████░░░░░░░░░░░░░░   44.44 % 
+Python                   25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
+Lua                      20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
+C                        19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
+Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
 
 🔥 Editors: 
-VS Code                  1 hr 31 mins        █████████████░░░░░░░░░░░░   50.97 % 
-Claude Code              1 hr 28 mins        ████████████░░░░░░░░░░░░░   49.03 % 
+VS Code                  2 hrs 1 min         ██████████████░░░░░░░░░░░   55.27 % 
+Claude Code              1 hr 37 mins        ███████████░░░░░░░░░░░░░░   44.73 % 
 
 🐱‍💻 Projects: 
-neogamakay               1 hr 58 mins        █████████████████░░░░░░░░   66.02 % 
-delta                    37 mins             █████░░░░░░░░░░░░░░░░░░░░   20.91 % 
-neogamakay-screen        17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.82 % 
-pedro                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+neogamakay               1 hr 58 mins        ██████████████░░░░░░░░░░░   54.21 % 
+zotar-api                39 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
+delta                    37 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
+neogamakay-screen        17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
+pedro                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
 
 💻 Operating System: 
-Linux                    2 hrs 59 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 39 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 54 mins (63.45%)
+⏱ AI Coding Time: 2 hrs 9 mins (59.21%)
 
-✍️ 9,922 lines written by AI, 593 lines written by hand (94.36% AI-written)
+✍️ 10,281 lines written by AI, 613 lines written by hand (94.37% AI-written)
 
-🔤 1,222,958 Input Tokens, 429,470 Output Tokens
+🔤 1,355,066 Input Tokens, 458,028 Output Tokens
 
-💵 $23.63 Estimated AI Cost This Week
+💵 $24.98 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 22 AI Prompts
+🧠 6 AI Sessions, 26 AI Prompts
 
-Opus                     10,146 lines        █████████████████████████   100.00 % 
+Opus                     10,505 lines        █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.36% of written lines came from AI
-📄 Detailed Prompter — average 1,023 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 5.84% of changed lines were hand-edited
+🤖 AI-Driven — 94.37% of written lines came from AI
+📄 Detailed Prompter — average 880 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 5.89% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -123,5 +124,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 21:56:59 UTC
+ Last Updated on 22/12/2026 01:02:46 UTC
 <!--END_SECTION:waka-->
