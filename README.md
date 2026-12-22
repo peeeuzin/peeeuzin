@@ -68,47 +68,45 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Rust                     1 hr 37 mins        ███████████░░░░░░░░░░░░░░   44.44 % 
-Python                   25 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
-Lua                      20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.22 % 
-C                        19 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Markdown                 10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
+Rust                     50 mins             ████████████░░░░░░░░░░░░░   47.01 % 
+Python                   25 mins             ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
+Lua                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
+Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
+YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 1 min         ██████████████░░░░░░░░░░░   55.27 % 
-Claude Code              1 hr 37 mins        ███████████░░░░░░░░░░░░░░   44.73 % 
+VS Code                  1 hr 4 mins         ███████████████░░░░░░░░░░   60.95 % 
+Claude Code              41 mins             ██████████░░░░░░░░░░░░░░░   39.05 % 
 
 🐱‍💻 Projects: 
-neogamakay               1 hr 58 mins        ██████████████░░░░░░░░░░░   54.21 % 
-zotar-api                39 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.89 % 
-delta                    37 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-neogamakay-screen        17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.07 % 
-pedro                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+zotar-api                39 mins             █████████░░░░░░░░░░░░░░░░   36.76 % 
+delta                    37 mins             █████████░░░░░░░░░░░░░░░░   35.26 % 
+neogamakay               29 mins             ███████░░░░░░░░░░░░░░░░░░   27.98 % 
 
 💻 Operating System: 
-Linux                    3 hrs 39 mins       █████████████████████████   100.00 % 
+Linux                    1 hr 46 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 9 mins (59.21%)
+⏱ AI Coding Time: 51 mins (48.34%)
 
-✍️ 10,281 lines written by AI, 613 lines written by hand (94.37% AI-written)
+✍️ 1,902 lines written by AI, 590 lines written by hand (76.32% AI-written)
 
-🔤 1,355,066 Input Tokens, 458,028 Output Tokens
+🔤 515,063 Input Tokens, 146,507 Output Tokens
 
-💵 $24.98 Estimated AI Cost This Week
+💵 $10.07 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 26 AI Prompts
+🧠 4 AI Sessions, 14 AI Prompts
 
-Opus                     10,505 lines        █████████████████████████   100.00 % 
+Opus                     2,057 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 94.37% of written lines came from AI
-📄 Detailed Prompter — average 880 characters per prompt
+🤖 AI-Driven — 76.32% of written lines came from AI
+📝 Concise Prompter — average 66 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 5.89% of changed lines were hand-edited
+🚀 High AI Trust — 23.51% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -124,5 +122,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 01:02:46 UTC
+ Last Updated on 22/12/2026 23:32:52 UTC
 <!--END_SECTION:waka-->
