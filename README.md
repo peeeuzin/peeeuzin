@@ -39,9 +39,9 @@ export default me;
 ```
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C920%20hrs%2010%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C920%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-52%20hrs%2023%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -68,45 +68,46 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Rust                     50 mins             ████████████░░░░░░░░░░░░░   47.01 % 
-Python                   25 mins             ██████░░░░░░░░░░░░░░░░░░░   23.52 % 
-Lua                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
-Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
-YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
+Rust                     36 mins             ███████████░░░░░░░░░░░░░░   43.23 % 
+Python                   25 mins             ████████░░░░░░░░░░░░░░░░░   30.07 % 
+Other                    6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.63 % 
+YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
+Bash                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.30 % 
 
 🔥 Editors: 
-VS Code                  1 hr 4 mins         ███████████████░░░░░░░░░░   60.95 % 
-Claude Code              41 mins             ██████████░░░░░░░░░░░░░░░   39.05 % 
+VS Code                  1 hr 2 mins         ███████████████████░░░░░░   75.43 % 
+Claude Code              20 mins             ██████░░░░░░░░░░░░░░░░░░░   24.57 % 
 
 🐱‍💻 Projects: 
-zotar-api                39 mins             █████████░░░░░░░░░░░░░░░░   36.76 % 
-delta                    37 mins             █████████░░░░░░░░░░░░░░░░   35.26 % 
-neogamakay               29 mins             ███████░░░░░░░░░░░░░░░░░░   27.98 % 
+zotar-api                39 mins             ████████████░░░░░░░░░░░░░   47.00 % 
+delta                    37 mins             ███████████░░░░░░░░░░░░░░   45.08 % 
+neogamakay               6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.84 % 
+pedro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 
 💻 Operating System: 
-Linux                    1 hr 46 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 23 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 mins (48.34%)
+⏱ AI Coding Time: 29 mins (35.18%)
 
-✍️ 1,902 lines written by AI, 590 lines written by hand (76.32% AI-written)
+✍️ 1,692 lines written by AI, 585 lines written by hand (74.31% AI-written)
 
-🔤 515,063 Input Tokens, 146,507 Output Tokens
+🔤 280,582 Input Tokens, 98,996 Output Tokens
 
-💵 $10.07 Estimated AI Cost This Week
+💵 $4.77 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 14 AI Prompts
+🧠 4 AI Sessions, 10 AI Prompts
 
-Opus                     2,057 lines         █████████████████████████   100.00 % 
+Opus                     1,847 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 76.32% of written lines came from AI
-📝 Concise Prompter — average 66 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🚀 High AI Trust — 23.51% of changed lines were hand-edited
+🤖 AI-Driven — 74.31% of written lines came from AI
+📝 Concise Prompter — average 62 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 25.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -122,5 +123,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 23:32:52 UTC
+ Last Updated on 23/12/2026 23:28:42 UTC
 <!--END_SECTION:waka-->
