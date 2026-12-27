@@ -68,48 +68,47 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Other                    1 hr 22 mins        █████████████░░░░░░░░░░░░   52.11 % 
-Rust                     34 mins             █████░░░░░░░░░░░░░░░░░░░░   21.98 % 
-Python                   25 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
-YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
-Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+Other                    1 hr 22 mins        █████████████████░░░░░░░░   68.31 % 
+Python                   25 mins             █████░░░░░░░░░░░░░░░░░░░░   20.85 % 
+YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+Bash                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
 
 🔥 Editors: 
-Claude Code              1 hr 36 mins        ███████████████░░░░░░░░░░   60.75 % 
-VS Code                  1 hr 2 mins         ██████████░░░░░░░░░░░░░░░   39.25 % 
+Claude Code              1 hr 28 mins        ██████████████████░░░░░░░   73.48 % 
+VS Code                  31 mins             ███████░░░░░░░░░░░░░░░░░░   26.52 % 
 
 🐱‍💻 Projects: 
-skills-contadores        1 hr 16 mins        ████████████░░░░░░░░░░░░░   48.09 % 
-zotar-api                39 mins             ██████░░░░░░░░░░░░░░░░░░░   24.83 % 
-delta                    37 mins             ██████░░░░░░░░░░░░░░░░░░░   23.77 % 
-neogamakay               5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.27 % 
-pedro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+skills-contadores        1 hr 16 mins        ████████████████░░░░░░░░░   63.09 % 
+zotar-api                39 mins             ████████░░░░░░░░░░░░░░░░░   32.57 % 
+neogamakay               5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.29 % 
+pedro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Linux                    2 hrs 38 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs               █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 45 mins (66.64%)
+⏱ AI Coding Time: 1 hr 34 mins (78.38%)
 
-✍️ 1,692 lines written by AI, 585 lines written by hand (74.31% AI-written)
+✍️ 359 lines written by AI, 20 lines written by hand (94.72% AI-written)
 
-🔤 393,598 Input Tokens, 131,741 Output Tokens
+🔤 284,485 Input Tokens, 64,373 Output Tokens
 
-💵 $5.18 Estimated AI Cost This Week
+💵 $3.16 Estimated AI Cost This Week
 
-🧠 6 AI Sessions, 37 AI Prompts
+🧠 5 AI Sessions, 35 AI Prompts
 
-Opus                     1,827 lines         █████████████████████████   100.00 % 
+Opus                     359 lines           █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 74.31% of written lines came from AI
-📝 Concise Prompter — average 286 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 25.03% of changed lines were hand-edited
+🤖 AI-Driven — 94.72% of written lines came from AI
+📝 Concise Prompter — average 300 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 7.24% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -125,5 +124,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 22:21:15 UTC
+ Last Updated on 27/12/2026 22:40:10 UTC
 <!--END_SECTION:waka-->
