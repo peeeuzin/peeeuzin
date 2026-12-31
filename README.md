@@ -68,45 +68,43 @@ Sunday                   1056 commits        ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Rust                     34 mins             ███████████████████░░░░░░   75.31 % 
-TOML                     5 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-Other                    2 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
-Text                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.86 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.56 % 
+Rust                     32 mins             ████████████████████░░░░░   80.83 % 
+TOML                     5 mins              ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
+Text                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 🔥 Editors: 
-VS Code                  24 mins             █████████████░░░░░░░░░░░░   53.40 % 
-Claude Code              21 mins             ████████████░░░░░░░░░░░░░   46.60 % 
+VS Code                  21 mins             ██████████████░░░░░░░░░░░   54.10 % 
+Claude Code              18 mins             ███████████░░░░░░░░░░░░░░   45.90 % 
 
 🐱‍💻 Projects: 
-labdaw                   40 mins             ██████████████████████░░░   88.52 % 
-neogamakay               5 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.33 % 
-pedro                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
+labdaw                   40 mins             █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    45 mins             █████████████████████████   100.00 % 
+Linux                    40 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 mins (65.86%)
+⏱ AI Coding Time: 27 mins (67.34%)
 
 ✍️ 2,178 lines written by AI, 15 lines written by hand (99.32% AI-written)
 
-🔤 461,607 Input Tokens, 213,909 Output Tokens
+🔤 422,246 Input Tokens, 210,839 Output Tokens
 
-💵 $7.72 Estimated AI Cost This Week
+💵 $7.59 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 6 AI Prompts
+🧠 1 AI Sessions, 2 AI Prompts
 
 Opus                     2,190 lines         █████████████████████████   100.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.32% of written lines came from AI
-📝 Concise Prompter — average 91 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 195 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🚀 High AI Trust — 0.82% of changed lines were hand-edited
 ```
 
@@ -123,5 +121,5 @@ Java                     1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 23:57:30 UTC
+ Last Updated on 31/12/2026 00:04:09 UTC
 <!--END_SECTION:waka-->
